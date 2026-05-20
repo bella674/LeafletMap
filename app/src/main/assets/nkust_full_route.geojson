@@ -1,0 +1,1566 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "routeId": "route_001",
+    "routeName": "我的導航路線",
+    "description": "",
+    "transportMode": "driving",
+    "totalDistance": 3547,
+    "estimatedDuration": 878,
+    "pointCount": 18,
+    "createdAt": "2026-04-28T06:35:02.132Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.335584,
+            22.757849
+          ],
+          [
+            120.335205,
+            22.757717
+          ],
+          [
+            120.335169,
+            22.757705
+          ],
+          [
+            120.334681,
+            22.757526
+          ],
+          [
+            120.333961,
+            22.757263
+          ],
+          [
+            120.333961,
+            22.757263
+          ],
+          [
+            120.333961,
+            22.757263
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 0,
+        "roadName": "未知道路",
+        "distanceMeters": 179,
+        "durationSeconds": 43,
+        "speedLimitKmh": null,
+        "from": "起點",
+        "to": "中繼點1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.333961,
+            22.757263
+          ],
+          [
+            120.333905,
+            22.757242
+          ],
+          [
+            120.333738,
+            22.757176
+          ],
+          [
+            120.333656,
+            22.757101
+          ],
+          [
+            120.333595,
+            22.756975
+          ],
+          [
+            120.333569,
+            22.756839
+          ],
+          [
+            120.333591,
+            22.756723
+          ],
+          [
+            120.333777,
+            22.756115
+          ],
+          [
+            120.334126,
+            22.754939
+          ],
+          [
+            120.334134,
+            22.754914
+          ],
+          [
+            120.334134,
+            22.754914
+          ],
+          [
+            120.334134,
+            22.754914
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 1,
+        "roadName": "未知道路",
+        "distanceMeters": 288,
+        "durationSeconds": 69,
+        "speedLimitKmh": null,
+        "from": "中繼點1",
+        "to": "中繼點2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.334134,
+            22.754914
+          ],
+          [
+            120.334139,
+            22.754897
+          ],
+          [
+            120.334139,
+            22.754897
+          ],
+          [
+            120.333222,
+            22.754697
+          ],
+          [
+            120.333056,
+            22.754661
+          ],
+          [
+            120.333056,
+            22.754661
+          ],
+          [
+            120.333051,
+            22.754679
+          ],
+          [
+            120.333051,
+            22.754679
+          ],
+          [
+            120.333051,
+            22.754679
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 2,
+        "roadName": "未知道路",
+        "distanceMeters": 118,
+        "durationSeconds": 33,
+        "speedLimitKmh": null,
+        "from": "中繼點2",
+        "to": "中繼點3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.333051,
+            22.754679
+          ],
+          [
+            120.333044,
+            22.754707
+          ],
+          [
+            120.332726,
+            22.755935
+          ],
+          [
+            120.332668,
+            22.7561
+          ],
+          [
+            120.332622,
+            22.756197
+          ],
+          [
+            120.332552,
+            22.75627
+          ],
+          [
+            120.332476,
+            22.756325
+          ],
+          [
+            120.332359,
+            22.756365
+          ],
+          [
+            120.332289,
+            22.756363
+          ],
+          [
+            120.332289,
+            22.756363
+          ],
+          [
+            120.332289,
+            22.756363
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 3,
+        "roadName": "未知道路",
+        "distanceMeters": 215,
+        "durationSeconds": 52,
+        "speedLimitKmh": null,
+        "from": "中繼點3",
+        "to": "中繼點4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.332289,
+            22.756363
+          ],
+          [
+            120.332249,
+            22.756362
+          ],
+          [
+            120.331584,
+            22.756341
+          ],
+          [
+            120.331528,
+            22.756264
+          ],
+          [
+            120.331513,
+            22.756164
+          ],
+          [
+            120.331544,
+            22.755451
+          ],
+          [
+            120.331583,
+            22.754942
+          ],
+          [
+            120.331583,
+            22.754942
+          ],
+          [
+            120.331583,
+            22.754942
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 4,
+        "roadName": "未知道路",
+        "distanceMeters": 229,
+        "durationSeconds": 55,
+        "speedLimitKmh": null,
+        "from": "中繼點4",
+        "to": "中繼點6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.331583,
+            22.754942
+          ],
+          [
+            120.331585,
+            22.754914
+          ],
+          [
+            120.33158,
+            22.754864
+          ],
+          [
+            120.33158,
+            22.754864
+          ],
+          [
+            120.331554,
+            22.754832
+          ],
+          [
+            120.330485,
+            22.754813
+          ],
+          [
+            120.330238,
+            22.754808
+          ],
+          [
+            120.329757,
+            22.754797
+          ],
+          [
+            120.329757,
+            22.754797
+          ],
+          [
+            120.329757,
+            22.754797
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 5,
+        "roadName": "未知道路",
+        "distanceMeters": 198,
+        "durationSeconds": 48,
+        "speedLimitKmh": null,
+        "from": "中繼點6",
+        "to": "中繼點7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.329757,
+            22.754797
+          ],
+          [
+            120.329728,
+            22.754796
+          ],
+          [
+            120.329728,
+            22.754796
+          ],
+          [
+            120.329754,
+            22.752787
+          ],
+          [
+            120.329754,
+            22.752787
+          ],
+          [
+            120.329754,
+            22.752787
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 6,
+        "roadName": "未知道路",
+        "distanceMeters": 226,
+        "durationSeconds": 59,
+        "speedLimitKmh": null,
+        "from": "中繼點7",
+        "to": "中繼點8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.329754,
+            22.752787
+          ],
+          [
+            120.329755,
+            22.752749
+          ],
+          [
+            120.329755,
+            22.752749
+          ],
+          [
+            120.330371,
+            22.752758
+          ],
+          [
+            120.331295,
+            22.752772
+          ],
+          [
+            120.33139,
+            22.752774
+          ],
+          [
+            120.331472,
+            22.752775
+          ],
+          [
+            120.331485,
+            22.752776
+          ],
+          [
+            120.331485,
+            22.752776
+          ],
+          [
+            120.331485,
+            22.752776
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 7,
+        "roadName": "未知道路",
+        "distanceMeters": 182,
+        "durationSeconds": 49,
+        "speedLimitKmh": null,
+        "from": "中繼點8",
+        "to": "中繼點9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.331485,
+            22.752776
+          ],
+          [
+            120.332321,
+            22.752822
+          ],
+          [
+            120.332829,
+            22.752852
+          ],
+          [
+            120.333066,
+            22.752932
+          ],
+          [
+            120.333262,
+            22.753095
+          ],
+          [
+            120.333363,
+            22.753266
+          ],
+          [
+            120.3334,
+            22.753518
+          ],
+          [
+            120.333276,
+            22.753879
+          ],
+          [
+            120.333088,
+            22.75454
+          ],
+          [
+            120.333076,
+            22.754586
+          ],
+          [
+            120.333076,
+            22.754586
+          ],
+          [
+            120.333087,
+            22.754588
+          ],
+          [
+            120.333087,
+            22.754588
+          ],
+          [
+            120.333087,
+            22.754588
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 8,
+        "roadName": "未知道路",
+        "distanceMeters": 365,
+        "durationSeconds": 90,
+        "speedLimitKmh": null,
+        "from": "中繼點9",
+        "to": "中繼點10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.333087,
+            22.754588
+          ],
+          [
+            120.334162,
+            22.754825
+          ],
+          [
+            120.334162,
+            22.754825
+          ],
+          [
+            120.334165,
+            22.754815
+          ],
+          [
+            120.334165,
+            22.754815
+          ],
+          [
+            120.334165,
+            22.754815
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 9,
+        "roadName": "大學橋",
+        "distanceMeters": 115,
+        "durationSeconds": 29,
+        "speedLimitKmh": null,
+        "from": "中繼點10",
+        "to": "中繼點11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.334165,
+            22.754815
+          ],
+          [
+            120.334173,
+            22.754789
+          ],
+          [
+            120.334306,
+            22.75441
+          ],
+          [
+            120.334392,
+            22.754199
+          ],
+          [
+            120.334492,
+            22.754078
+          ],
+          [
+            120.334631,
+            22.754007
+          ],
+          [
+            120.334761,
+            22.753973
+          ],
+          [
+            120.334861,
+            22.753979
+          ],
+          [
+            120.334955,
+            22.75399
+          ],
+          [
+            120.3352,
+            22.754075
+          ],
+          [
+            120.335431,
+            22.754171
+          ],
+          [
+            120.335588,
+            22.754227
+          ],
+          [
+            120.335588,
+            22.754227
+          ],
+          [
+            120.335588,
+            22.754227
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 10,
+        "roadName": "未知道路",
+        "distanceMeters": 209,
+        "durationSeconds": 50,
+        "speedLimitKmh": null,
+        "from": "中繼點11",
+        "to": "中繼點12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.335588,
+            22.754227
+          ],
+          [
+            120.335605,
+            22.754233
+          ],
+          [
+            120.335713,
+            22.754303
+          ],
+          [
+            120.335819,
+            22.75442
+          ],
+          [
+            120.335943,
+            22.754541
+          ],
+          [
+            120.335945,
+            22.754572
+          ],
+          [
+            120.335945,
+            22.754572
+          ],
+          [
+            120.335945,
+            22.754572
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 11,
+        "roadName": "未知道路",
+        "distanceMeters": 54,
+        "durationSeconds": 13,
+        "speedLimitKmh": null,
+        "from": "中繼點12",
+        "to": "中繼點13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.335945,
+            22.754572
+          ],
+          [
+            120.33597,
+            22.754902
+          ],
+          [
+            120.336013,
+            22.75519
+          ],
+          [
+            120.336058,
+            22.75539
+          ],
+          [
+            120.336118,
+            22.755478
+          ],
+          [
+            120.336131,
+            22.755498
+          ],
+          [
+            120.336131,
+            22.755498
+          ],
+          [
+            120.336131,
+            22.755498
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 12,
+        "roadName": "未知道路",
+        "distanceMeters": 106,
+        "durationSeconds": 25,
+        "speedLimitKmh": null,
+        "from": "中繼點13",
+        "to": "中繼點14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.336131,
+            22.755498
+          ],
+          [
+            120.336217,
+            22.755625
+          ],
+          [
+            120.336461,
+            22.755791
+          ],
+          [
+            120.33681,
+            22.755908
+          ],
+          [
+            120.337022,
+            22.75593
+          ],
+          [
+            120.337245,
+            22.755868
+          ],
+          [
+            120.337519,
+            22.755774
+          ],
+          [
+            120.337702,
+            22.755751
+          ],
+          [
+            120.337907,
+            22.755765
+          ],
+          [
+            120.338306,
+            22.755839
+          ],
+          [
+            120.338591,
+            22.755951
+          ],
+          [
+            120.339424,
+            22.756277
+          ],
+          [
+            120.33983,
+            22.756412
+          ],
+          [
+            120.33983,
+            22.756412
+          ],
+          [
+            120.33983,
+            22.756412
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 13,
+        "roadName": "未知道路",
+        "distanceMeters": 413,
+        "durationSeconds": 104,
+        "speedLimitKmh": null,
+        "from": "中繼點14",
+        "to": "中繼點15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.339829,
+            22.756415
+          ],
+          [
+            120.339684,
+            22.756777
+          ],
+          [
+            120.339572,
+            22.75703
+          ],
+          [
+            120.339517,
+            22.757165
+          ],
+          [
+            120.339402,
+            22.757442
+          ],
+          [
+            120.339336,
+            22.757602
+          ],
+          [
+            120.33906,
+            22.758271
+          ],
+          [
+            120.338878,
+            22.758736
+          ],
+          [
+            120.338809,
+            22.758877
+          ],
+          [
+            120.338732,
+            22.758923
+          ],
+          [
+            120.338732,
+            22.758923
+          ],
+          [
+            120.338732,
+            22.758923
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 14,
+        "roadName": "未知道路",
+        "distanceMeters": 302,
+        "durationSeconds": 72,
+        "speedLimitKmh": null,
+        "from": "中繼點15",
+        "to": "中繼點16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.338725,
+            22.758927
+          ],
+          [
+            120.338621,
+            22.758944
+          ],
+          [
+            120.338488,
+            22.758906
+          ],
+          [
+            120.337543,
+            22.75857
+          ],
+          [
+            120.337335,
+            22.758491
+          ],
+          [
+            120.336508,
+            22.758157
+          ],
+          [
+            120.336508,
+            22.758157
+          ],
+          [
+            120.336508,
+            22.758157
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 15,
+        "roadName": "未知道路",
+        "distanceMeters": 246,
+        "durationSeconds": 59,
+        "speedLimitKmh": null,
+        "from": "中繼點16",
+        "to": "中繼點17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.336508,
+            22.758157
+          ],
+          [
+            120.336475,
+            22.758144
+          ],
+          [
+            120.336475,
+            22.758144
+          ],
+          [
+            120.336443,
+            22.758188
+          ],
+          [
+            120.336398,
+            22.75822
+          ],
+          [
+            120.336344,
+            22.758238
+          ],
+          [
+            120.336344,
+            22.758238
+          ],
+          [
+            120.336285,
+            22.758239
+          ],
+          [
+            120.336229,
+            22.758223
+          ],
+          [
+            120.336181,
+            22.758191
+          ],
+          [
+            120.336147,
+            22.758147
+          ],
+          [
+            120.33613,
+            22.758094
+          ],
+          [
+            120.336132,
+            22.75804
+          ],
+          [
+            120.336132,
+            22.75804
+          ],
+          [
+            120.335713,
+            22.757894
+          ],
+          [
+            120.335713,
+            22.757894
+          ],
+          [
+            120.335713,
+            22.757894
+          ]
+        ]
+      },
+      "properties": {
+        "segmentIndex": 16,
+        "roadName": "未知道路",
+        "distanceMeters": 104,
+        "durationSeconds": 26,
+        "speedLimitKmh": null,
+        "from": "中繼點17",
+        "to": "終點"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33558815717699,
+          22.75783806985265
+        ]
+      },
+      "properties": {
+        "pointIndex": 0,
+        "location": {
+          "lat": 22.75783806985265,
+          "lng": 120.33558815717699,
+          "bearing": 251
+        },
+        "instruction": {
+          "type": "start",
+          "text": "起點"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "🚀",
+          "color": "#27ae60",
+          "label": "起點"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33396005630493,
+          22.75726621999735
+        ]
+      },
+      "properties": {
+        "pointIndex": 1,
+        "location": {
+          "lat": 22.75726621999735,
+          "lng": 120.33396005630493,
+          "bearing": 244
+        },
+        "instruction": {
+          "type": "checkpoint",
+          "text": "中繼點1"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點1"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3341317176819,
+          22.754913992351746
+        ]
+      },
+      "properties": {
+        "pointIndex": 2,
+        "location": {
+          "lat": 22.754913992351746,
+          "lng": 120.3341317176819,
+          "bearing": 164
+        },
+        "instruction": {
+          "type": "turn_right",
+          "text": "中繼點2"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點2"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33306151628497,
+          22.754681488155484
+        ]
+      },
+      "properties": {
+        "pointIndex": 3,
+        "location": {
+          "lat": 22.754681488155484,
+          "lng": 120.33306151628497,
+          "bearing": 262
+        },
+        "instruction": {
+          "type": "turn_right",
+          "text": "中繼點3"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點3"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33228904008867,
+          22.756363919167637
+        ]
+      },
+      "properties": {
+        "pointIndex": 4,
+        "location": {
+          "lat": 22.756363919167637,
+          "lng": 120.33228904008867,
+          "bearing": 268
+        },
+        "instruction": {
+          "type": "straight",
+          "text": "中繼點4"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點4"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33156752586366,
+          22.754941200263744
+        ]
+      },
+      "properties": {
+        "pointIndex": 5,
+        "location": {
+          "lat": 22.754941200263744,
+          "lng": 120.33156752586366,
+          "bearing": 178
+        },
+        "instruction": {
+          "type": "turn_right",
+          "text": "中繼點6"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點6"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.32975703477861,
+          22.75478092085145
+        ]
+      },
+      "properties": {
+        "pointIndex": 6,
+        "location": {
+          "lat": 22.75478092085145,
+          "lng": 120.32975703477861,
+          "bearing": 271
+        },
+        "instruction": {
+          "type": "turn_left",
+          "text": "中繼點7"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點7"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.32975703477861,
+          22.752786811549438
+        ]
+      },
+      "properties": {
+        "pointIndex": 7,
+        "location": {
+          "lat": 22.752786811549438,
+          "lng": 120.32975703477861,
+          "bearing": 181
+        },
+        "instruction": {
+          "type": "turn_left",
+          "text": "中繼點8"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點8"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3314843773842,
+          22.75278483276307
+        ]
+      },
+      "properties": {
+        "pointIndex": 8,
+        "location": {
+          "lat": 22.75278483276307,
+          "lng": 120.3314843773842,
+          "bearing": 87
+        },
+        "instruction": {
+          "type": "straight",
+          "text": "中繼點9"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點9"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3330883383751,
+          22.7545825500796
+        ]
+      },
+      "properties": {
+        "pointIndex": 9,
+        "location": {
+          "lat": 22.7545825500796,
+          "lng": 120.3330883383751,
+          "bearing": 346
+        },
+        "instruction": {
+          "type": "turn_right",
+          "text": "中繼點10"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點10"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3341665863991,
+          22.75481554913586
+        ]
+      },
+      "properties": {
+        "pointIndex": 10,
+        "location": {
+          "lat": 22.75481554913586,
+          "lng": 120.3341665863991,
+          "bearing": 77
+        },
+        "instruction": {
+          "type": "turn_right",
+          "text": "中繼點11"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點11"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33558547496797,
+          22.754234782178035
+        ]
+      },
+      "properties": {
+        "pointIndex": 11,
+        "location": {
+          "lat": 22.754234782178035,
+          "lng": 120.33558547496797,
+          "bearing": 63
+        },
+        "instruction": {
+          "type": "straight",
+          "text": "中繼點12"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點12"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33588588237762,
+          22.75457611910597
+        ]
+      },
+      "properties": {
+        "pointIndex": 12,
+        "location": {
+          "lat": 22.75457611910597,
+          "lng": 120.33588588237762,
+          "bearing": 39
+        },
+        "instruction": {
+          "type": "straight",
+          "text": "中繼點13"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點13"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33614337444307,
+          22.755491293616753
+        ]
+      },
+      "properties": {
+        "pointIndex": 13,
+        "location": {
+          "lat": 22.755491293616753,
+          "lng": 120.33614337444307,
+          "bearing": 39
+        },
+        "instruction": {
+          "type": "straight",
+          "text": "中繼點14"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點14"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33982872962953,
+          22.75641536630323
+        ]
+      },
+      "properties": {
+        "pointIndex": 14,
+        "location": {
+          "lat": 22.75641536630323,
+          "lng": 120.33982872962953,
+          "bearing": 66
+        },
+        "instruction": {
+          "type": "turn_left",
+          "text": "中繼點15"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點15"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33875584602357,
+          22.758958017990704
+        ]
+      },
+      "properties": {
+        "pointIndex": 15,
+        "location": {
+          "lat": 22.758958017990704,
+          "lng": 120.33875584602357,
+          "bearing": 342
+        },
+        "instruction": {
+          "type": "turn_left",
+          "text": "中繼點16"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點16"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3365081548691,
+          22.758157631965084
+        ]
+      },
+      "properties": {
+        "pointIndex": 16,
+        "location": {
+          "lat": 22.758157631965084,
+          "lng": 120.3365081548691,
+          "bearing": 245
+        },
+        "instruction": {
+          "type": "u_turn",
+          "text": "中繼點17"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 10
+        },
+        "visual": {
+          "icon": "📍",
+          "color": "#2980b9",
+          "label": "中繼點17"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33571422100069,
+          22.757890505793927
+        ]
+      },
+      "properties": {
+        "pointIndex": 17,
+        "location": {
+          "lat": 22.757890505793927,
+          "lng": 120.33571422100069,
+          "bearing": 248
+        },
+        "instruction": {
+          "type": "end",
+          "text": "終點"
+        },
+        "audio": {
+          "src": "",
+          "triggerDistanceMeters": 20
+        },
+        "visual": {
+          "icon": "🏁",
+          "color": "#e74c3c",
+          "label": "終點"
+        }
+      }
+    }
+  ]
+}
